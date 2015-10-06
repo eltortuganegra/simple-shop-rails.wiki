@@ -1,0 +1,1 @@
+**confirmation code** is a Universally Unique IDentifier (UUID) string. RFC 4122 for details of UUID.
